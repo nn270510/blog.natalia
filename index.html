@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Blog da Natália</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Alice&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    background-color:#dff7f2;
+    font-family:Georgia, serif;
+    color:#333;
+}
+
+/* CABEÇALHO */
+
+header{
+    background-color:#dff7f2;
+    padding:25px;
+    text-align:center;
+}
+
+.menu{
+    margin-bottom:30px;
+}
+
+.menu a{
+    text-decoration:none;
+}
+
+.menu button{
+    background:#49b6a5;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    margin:5px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.menu button:hover{
+    background:#2f8f80;
+    transform:scale(1.05);
+}
+
+h1{
+    font-family:"The Seasons", serif;
+    font-size:60px;
+    color:#0b6b5d;
+    letter-spacing:3px;
+}
+
+.subtitulo{
+    margin-top:10px;
+    font-size:20px;
+    font-family:Georgia, serif;
+}
+
+/* PÁGINA INICIAL */
+
+.imagem-inicial{
+    width:80%;
+    height:100px;
+    margin:40px auto;
+    border:3px dashed #49b6a5;
+    border-radius:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:white;
+    color:#49b6a5;
+    font-size:22px;
+}
+
+/* TÍTULOS */
+
+.titulo{
+    font-family:'Alice', serif;
+    font-size:45px;
+    text-align:center;
+    margin-top:60px;
+    color:#0b6b5d;
+}
+
+/* SOBRE MIM */
+
+.container{
+    width:85%;
+    margin:auto;
+}
+
+.botao-toggle{
+    display:block;
+    margin:20px auto;
+    padding:12px 30px;
+    border:none;
+    background:#49b6a5;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.conteudo{
+    display:none;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    line-height:1.9;
+    font-size:18px;
+    text-align:justify;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* FAVORITOS */
+
+.favoritos{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    width:85%;
+    margin:40px auto;
+}
+
+.coluna{
+    background:white;
+    min-height:300px;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.coluna h3{
+    text-align:center;
+    margin-bottom:15px;
+    color:#0b6b5d;
+}
+
+/* MEMÓRIAS */
+
+.memoria-texto{
+    width:85%;
+    margin:20px auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:20px;
+}
+
+.seta{
+    text-align:center;
+    font-size:50px;
+    color:#0b6b5d;
+    animation:descer 1s infinite alternate;
+}
+
+@keyframes descer{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(15px);
+    }
+}
+
+.categoria{
+    width:90%;
+    margin:50px auto;
+}
+
+.categoria h3{
+    text-align:left;
+    margin-bottom:20px;
+    color:#0b6b5d;
+    font-size:30px;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(5, 1fr);
+    gap:15px;
+}
+
+.galeria img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    background:white;
+    border:3px solid #49b6a5;
+    border-radius:15px;
+    padding:5px;
+    display:block;
+}
+
+
+.galeria img:hover{
+    transform:scale(1.03);
+}
+
+
+/* RODAPÉ */
+
+footer{
+    background:#49b6a5;
+    text-align:center;
+    padding:30px;
+    margin-top:60px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+    font-size:22px;
+    font-weight:bold;
+}
+
+footer a:hover{
+    text-decoration:underline;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="menu">
+    <a href="#sobre"><button>Sobre Mim</button></a>
+    <a href="#favoritos"><button>Favoritos</button></a>
+    <a href="#memorias"><button>Memórias</button></a>
+</div>
+
+<h1>BLOG DA NATÁLIA</h1>
+
+<p class="subtitulo">
+Entre lembranças, gostos e momentos especiais da minha vida!
+</p>
+
+
+<img src="eu4.PNG" alt="Minha foto" width="500">
+
+</div>
+
+</header>
+
+<section id="sobre">
+
+<h2 class="titulo">Sobre Mim</h2>
+
+<button class="botao-toggle" onclick="mostrarTexto()">
+Aqui compartilho um pouco de mim e de quem sou...
+</button>
+
+<div class="container">
+
+<div id="textoSobre" class="conteudo">
+
+<p>
+Meu nome é Natália Emanuelle Cruz Fernandes, tenho 16 anos e moro em Passabém – MG. Atualmente, estou no 2º ano do Ensino Médio em tempo integral, cursando Técnico em Informática na Escola Estadual “Luíza” dos Santos Ferreira.
+</p>
+
+<br>
+
+<p>
+Sou uma pessoa dedicada, atenciosa e sempre procuro dar o meu melhor em tudo o que faço. Acredito que uma das minhas maiores virtudes é ser leal e sincera com as pessoas, valorizando muito as relações verdadeiras.
+</p>
+
+<br>
+
+<p>
+Tenho como base a minha família — eles são minha maior motivação e faço de tudo para vê-los bem e felizes. Minha mãe, meu pai e minha irmã são pessoas batalhadoras e trabalhadoras, que fazem de tudo e mais um pouco pra me ver feliz. Também me esforço constantemente para ser a melhor versão de mim mesma, evoluindo como pessoa e aprendendo com cada fase da vida.
+</p>
+
+<br>
+
+<p>
+Sou muito ligada a memórias e momentos especiais. Gosto de viver experiências que ficam guardadas, seja em grandes aventuras ou em pequenos detalhes do dia a dia.
+</p>
+
+<br>
+
+<p>
+Tenho um carinho especial por doces e gosto muito de fazê-los também. É algo que me traz alegria, conforto e satisfação.
+</p>
+
+<br>
+
+<p>
+Gosto de aproveitar momentos simples, como estar com meus amigos e familiares, me divertir e viver experiências leves e felizes. Sou apaixonada por piscina, diversão, boas risadas e boas companhias.
+</p>
+
+<br>
+
+<p>
+Não tenho um gênero musical favorito, pois minha vibe muda bastante de acordo com o dia e o momento. Gosto de músicas que combinam com o que estou sentindo.
+</p>
+
+<br>
+
+<p>
+Também gosto muito de estar nas redes sociais, principalmente Instagram e TikTok, onde passo um tempo me distraindo e acompanhando conteúdos que me interessam. Gosto muito de assistir novelas (assim como meu pai) e não gosto de perder nenhum capítulo.
+</p>
+
+<br>
+
+<p>
+Meu maior sonho é ser feliz e realizada, construindo uma vida da qual eu me orgulhe. Quero me formar em uma boa faculdade e conquistar um bom emprego, mesmo ainda não tendo decidido exatamente qual curso seguir.
+</p>
+
+<br>
+
+<p>
+Por enquanto, estou em busca de descobrir mais sobre mim mesma e sobre o que realmente quero para o meu futuro.
+</p>
+
+<br>
+
+<p>
+Sou uma menina de fé que aprendi com minha mãe a confiar nos planos de Deus e no seu cuidado em cada detalhe da minha vida, acreditando que ele me fortalece em todos os momentos e está sempre comigo. "Seja forte e corajosa, não temas, porque o Senhor teu Deus é contigo." 
+</p>
+
+<br>
+
+<p>
+Sou alguém que valoriza muito a família, os amigos e os pequenos momentos da vida. Tento sempre evoluir, aprender e crescer, sem deixar de lado quem eu sou de verdade.
+</p>
+
+</div>
+</div>
+</section>
+
+<section id="favoritos">
+
+<h2 class="titulo">Favoritos</h2>  
+
+<div class="favoritos">
+
+<div class="coluna">
+<h3>Filmes / Séries</h3>
+<p>• Diário de um vampiro - série;</p>
+<p>• Truque de mestre 1 e 2 - filme;</p>
+<p>• Minha Culpa/ Sua Culpa/ Nossa Culpa - filmes;</p>
+<p>• Continência ao Amor - filme;</p>
+<p>• To Rica 1 e 2 - filmes;</p>
+<p>• Os Farofeiros 1 e 2 - filmes;</p>
+<p>• Outer Banks - série;</p>
+<p>• De Volta aos 15 - série;</p>
+<p>• Henola Holmes 1 e 2 - filmes; </p>
+<p>• Malévola - filme.</p> 
+</div>
+
+
+<div class="coluna">
+    
+<h3>Músicas</h3>
+<p>• Rainha da Pista -  ConeCrewDiretoria;</p>
+<p>• Irmão da Lua Amigo das Estrelas - Zezé de Camargo e Luciano;</p>
+<p>• Poesia Acústica (2,3,6 e 9) - Pineapple StormTV/ Malak;</p>
+<p>• Eu Era - Marcos & Belutti;</p>
+<p>• Romântico Anônimo - Marcos & Belutti;</p>
+<p>• Vem Cá - Pelé MilFlows;</p>
+<p>• Baila Mais - Orgânico;</p>
+<p>• Planos Impossíveis - Jads & Jadson;</p>
+<p>• A Droga do Amor - Ari Acustico;</p>
+<p>• Ele Quer Ser Eu -  Henrique & Juliano.</p>
+</div>
+
+
+
+
+<div class="coluna">
+<h3>Livros</h3>
+<p>• Até o verão terminar - Colleen Hoover;</p>
+<p>• As mil partes do meu coração - Colleen Hover;</p>
+<p>• Todo esse tempo - Rachel Lippincott e Mikki Daughtry;</p>
+<p>• Se não fosse você - Colleen Hoover; </p>
+<p>• Confesse - Colleen Hoover;</p>
+<p>• Hopeless (Um Caso Perdido, Sem esperança, Em busca da Cinderela / Em busca da perfeição) - Colleen Hoover;</p>
+<p>• Slammed (Métrica, Pausa, Essa Garota) - Colleen Hoover;</p>
+<p>• Assim que Acaba/ Assim que Começa - Colleen Hoover;</p>
+<p>• Verity - Colleen Hoover;</p>
+<p>• Todas as suas Imperfeições - Colleen Hoover.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="memorias">
+
+<h2 class="titulo">Memórias</h2>
+
+<p class="memoria-texto">
+Cada fotografia representa um instante único da minha jornada.
+Neste espaço, vou reunir registros de momentos importantes,
+pessoas essenciais, passeios, e pequenas alegrias que fizeram
+parte da minha história.
+</p>
+
+<div class="seta">↓</div>
+
+<div class="categoria">
+<h3>Eu</h3>
+
+<div class="galeria">
+<img src="eu1.PNG" alt="Minha foto"> 
+<img src="eu2.PNG" alt="Minha foto">
+<img src="eu3.PNG" alt="Minha foto">
+<img src="capa.jpg" alt="Minha foto">
+<img src="eu5.PNG" alt="Minha foto"> 
+<img src="eu6.PNG" alt="Minha foto"> 
+<img src="eu7.PNG" alt="Minha foto"> 
+<img src="eu8.PNG" alt="Minha foto"> 
+<img src="eu9.PNG" alt="Minha foto">
+<img src="eu10.PNG" alt="Minha foto"> 
+
+</div>
+</div>
+
+<div class="categoria">
+<h3>Família</h3>
+
+<div class="galeria">
+<img src="familia1.jpg" alt="Minha foto"> 
+<img src="familia2.PNG" alt="Minha foto">
+<img src="familia3.PNG" alt="Minha foto"> 
+<img src="familia4.PNG" alt="Minha foto">
+<img src="familia5.PNG" alt="Minha foto"> 
+<img src="familia6.PNG" alt="Minha foto"> 
+<img src="familia7.PNG" alt="Minha foto">
+<img src="familia8.PNG" alt="Minha foto"> 
+<img src="familia9.PNG" alt="Minha foto"> 
+<img src="familia10.PNG" alt="Minha foto">
+</div>
+</div>
+
+<div class="categoria">
+<h3>Amigos</h3>
+
+<div class="galeria">
+<img src="amigos1.PNG" alt="Minha foto">
+<img src="amigos2.PNG" alt="Minha foto">
+<img src="amigos3.PNG" alt="Minha foto">
+<img src="amigos4.PNG" alt="Minha foto"> 
+<img src="amigos5.PNG" alt="Minha foto">
+<img src="amigos6.PNG" alt="Minha foto">
+<img src="amigos7.PNG" alt="Minha foto">
+<img src="amigos8.PNG" alt="Minha foto">
+<img src="amigos9.PNG" alt="Minha foto">
+<img src="amigos10.PNG" alt="Minha foto"> 
+</div> <div class="frase-fe">
+  "Insista, Persista, mas nunca Desista, um dia você Conquista!".
+</div>
+
+<style>
+  .frase-fe {
+    text-align: center;
+    font-family: cursive;
+    color: #006d6f; /* verde água escuro */
+    font-size: 20px;
+    margin: 30px 0;
+    white-space: nowrap; /* Garante que ela fique estritamente em uma linha */
+  }
+</style>
+</div>
+
+<style>
+  .frase-fe {
+    text-align: center;
+    font-family: cursive;
+    color: #006d6f; /* verde água escuro */
+    font-size: 20px;
+    margin: 30px 0;
+  }
+</style>
+</div>
+</div>
+
+</section>
+
+<footer>
+    <a href="https://www.instagram.com/nataliaemanuelle09" target="_blank" class="instagram">
+        @nataliaemanuelle09
+    </a>
+</footer>
+</footer>
+
+</body>
+</html>
+
+
+<script>
+
+function mostrarTexto(){
+    var texto = document.getElementById("textoSobre");
+
+    if(texto.style.display === "block"){
+        texto.style.display = "none";
+    }else{
+        texto.style.display = "block";
+    }
+}
+
+</script>
+
+</body>
+</html>
